@@ -6,7 +6,7 @@ const { syDuquJson, syBaocunJson } = require('./bendiShuju.js');
 // 后端私密密钥文件（包含私钥，仅后端签名使用，不对外暴露）
 const miyaoWenjian = path.join(__dirname, '..', 'keys', 'jueseMiyao.json');
 // 同步给区块链端的公开公钥白名单（只含公钥与环节权限，不含私钥）
-const lianDuanBaimingdanWenjian = path.join(__dirname, '..', '..', 'blockchain', 'keys', 'gongyaoBaimingdan.json');
+const lianDuanBaimingdanWenjian = path.join(__dirname, '..', '..', 'blockchaindemo', 'keys', 'gongyaoBaimingdan.json');
 
 /**
  * 公共能力：规范拼接待签名原文（固定字段顺序，排除 gongyao 与 qianming）
